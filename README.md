@@ -40,9 +40,9 @@ The module creates:
 
 | Variable | Description | Default |
 |----------|-------------|---------|
-| `aws_region` | AWS region for resource deployment | `ap-south-1` |
-| `vpc_name` | Name tag for the VPC | `CorpProd` |
-| `ipv4_cidr` | IPv4 CIDR block for the VPC | `10.0.0.0/16` |
+| `aws_region` | AWS region for resource deployment | See variables.tf |
+| `vpc_name` | Name tag for the VPC | See variables.tf |
+| `ipv4_cidr` | IPv4 CIDR block for the VPC | See variables.tf |
 | `vpc_tenancy` | Instance tenancy for the VPC | `default` |
 | `vpc_subnet_config_pub` | Configuration map for public subnets | See variables.tf |
 | `vpc_subnet_config_pri` | Configuration map for private subnets | See variables.tf |
